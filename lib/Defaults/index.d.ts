@@ -4,7 +4,7 @@ export const DEFAULT_ORIGIN: "https://web.whatsapp.com";
 export const CALL_VIDEO_PREFIX: "https://call.whatsapp.com/video/";
 export const CALL_AUDIO_PREFIX: "https://call.whatsapp.com/voice/";
 export const DONATE_URL: "https://saweria.co/itsliaaa";
-export const LIBRARY_NAME: "itsliaaa/baileys";
+export const LIBRARY_NAME: "kiuur/bails";
 export const TEXT_ENCODER: TextEncoder;
 export const TEXT_DECODER: TextDecoder;
 export const DEF_CALLBACK_PREFIX: "CB:";

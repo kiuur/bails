@@ -1,5 +1,5 @@
 {
-   "name": "@itsliaaa/baileys",
+   "name": "@kiuur/bails",
    "version": "0.5.6",
    "description": "A lightweight, dependency-minimal Baileys v7 fork with newsletter media upload fixes, interactive messages, albums, and extended message type support.",
    "main": "lib/index.js",
@@ -13,7 +13,7 @@
    },
    "repository": {
       "type": "git",
-      "url": "git+https://github.com/itsliaaa/baileys.git"
+      "url": "git+https://github.com/kiuur/bails.git"
    },
    "files": [
       "lib/**/*",
@@ -32,7 +32,7 @@
       "whatsapp-bot",
       "whatsapp-web"
    ],
-   "homepage": "https://github.com/itsliaaa/baileys#readme",
+   "homepage": "https://github.com/kiuur/bails#readme",
    "author": "Lia Wynn",
    "license": "MIT",
    "dependencies": {
